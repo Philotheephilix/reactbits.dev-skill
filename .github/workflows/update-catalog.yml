@@ -1,9 +1,5 @@
 name: Update React Bits catalog
 
-on:
-  schedule:
-    - cron: '17 3 * * *' # daily, off the hour to dodge GitHub's top-of-hour scheduler load
-  workflow_dispatch: {}
 
 permissions:
   contents: write
