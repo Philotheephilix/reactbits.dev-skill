@@ -22,9 +22,10 @@ SOFTWARE.
 
 ---
 
-This license covers the tooling in this repository (SKILL.md, scripts,
-workflow, catalog metadata) only. It does not cover React Bits itself.
-Component source fetched at install time by scripts/rb-add.mjs comes
-directly from https://reactbits.dev and remains governed by React Bits'
-own license (MIT + Commons Clause License Condition v1.0, © David Haz):
+This license covers the original skill, references, website code, tests,
+configuration and documentation in this repository. It does not cover
+React Bits itself or the upstream implementations/styles installed in
+src/components/. Those remain governed by React Bits' own license
+(MIT + Commons Clause License Condition v1.0, © 2026 David Haz), reproduced
+in THIRD_PARTY_NOTICES.md and included with the deployed website:
 https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md

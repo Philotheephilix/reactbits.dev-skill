@@ -4,13 +4,13 @@
     "name": "Philotheephilix"
   },
   "metadata": {
-    "description": "React Bits (reactbits.dev) component-fetching skill for Claude Code",
-    "version": "1.0.0"
+    "description": "React Bits skill: component selection, aesthetic guidance and official shadcn MCP/CLI delivery",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "react-bits",
-      "description": "Fetches React Bits animated components from the live registry instead of recalling them from memory",
+      "description": "Proactive aesthetic selection of React Bits loaders, cards, backgrounds and micro-interactions using official tooling",
       "source": "./",
       "strict": false,
       "skills": [

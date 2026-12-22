@@ -1,0 +1,13 @@
+# Judgment section replacement
+
+User identified “Same components. Different judgment” as sloppy and insufficiently reactive. Prior request explicitly asked for direct implementation, detailed composition and reactive elements. Replace this section only; keep living field, native-scroll red/green reversal, specimens and installation.
+
+Approach: one full-width editorial interface with the same DOM progressively corrected. Reject another rotation-only portfolio card and side-by-side wipe: neither demonstrates component-level judgment. Heading becomes a compact top row rather than a large competing left column. Artwork, article typography, navigation and three selectable feature covers compose an actual publication, labelled fictional.
+
+Scroll stages: align layout → establish hierarchy → quiet competing effects. Distinct ranges control individual geometry, type scale, art separation and effects. Range control and bad/good buttons permit direct exploration without scroll interception. Feature selection changes art, title and description; reading action reveals local article notes. Pointer lighting/depth confined to artwork; touch/keyboard have equivalent selection. Colour and text label the state; reduced motion shows two complete static interfaces. Pause removes ambient pointer motion but keeps controls usable.
+
+Responsive: desktop full-width composition, phone stacked art/type with concise cover strip; short viewports use natural flow rather than clipped sticky content. No new animation libraries, raster generation or factual product claims. Test direct controls, staged geometry, article selection/read, pointer response, static reduced states and existing native reversal. Batched desktop/mobile inspection, consolidated fixes, full verification. No deployment/commit.
+
+Implementation evidence: complete OFFSET journal replaces Nocturne. Direct controls retain their setting through incidental browser focus/scroll; actual wheel/touch/page-scroll input resumes scroll choreography. Desktop pointer artwork is bounded and disabled for reduced motion or paused atmosphere. Short portrait uses natural flow; desktop sticky layout remains where space permits. Production suite 41 passed / 1 intentionally skipped touch-only mouse test; unit 3 passed; build, audit and diff checks passed. Independent review pending.
+
+Review correction evidence: complete interactive bad/good journals replace sticky choreography at 320px and landscape heights ≤600px, so artwork and controls never need to be reached offscreen. Scrollbar position changes release direct override after incidental control-focus scroll settles. Final production suite 44 passed / 1 intentionally skipped; unit 3 passed, build/diff passed. Targeted independent recheck pending.

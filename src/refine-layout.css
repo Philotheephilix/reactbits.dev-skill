@@ -1,0 +1,90 @@
+/* Layout-only refinements; load after styles.css. */
+
+/* Keep secondary actions comfortable for touch without enlarging their type. */
+.brand,
+.site-header nav > a,
+.hero-explore,
+.text-link,
+.art-details a,
+.source-strip a,
+.footer-links a {
+  min-height: 44px;
+}
+
+.site-header nav > a {
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* Allow installation text to wrap inside its grid column. */
+.workflow > *,
+.install > * {
+  min-width: 0;
+}
+
+.scene-controls,
+.footer-links {
+  flex-wrap: wrap;
+}
+
+/* The specimen needs enough width for the interface and its explanation. */
+@media (min-width: 761px) and (max-width: 960px) {
+  .section-heading {
+    display: block;
+    margin-bottom: 36px;
+  }
+
+  .section-intro {
+    max-width: none;
+    margin-top: 24px;
+  }
+
+  .specimen {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .specimen-stage {
+    padding: 64px 32px 32px;
+  }
+
+  .rationale {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding: 32px;
+  }
+
+  .workflow,
+  .install {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Preserve the base stylesheet's compact navigation. */
+  .site-header nav > a:not(.nav-install) {
+    display: none;
+  }
+
+  .source-strip {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Three equal full-width targets avoid an isolated third choice. */
+  .scene-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+}

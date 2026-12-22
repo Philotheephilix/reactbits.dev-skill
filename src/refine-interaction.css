@@ -1,0 +1,26 @@
+/* Site integration fixes; upstream components remain identifiable. */
+.specimen .portfolio-card {
+  --spotlight-card-surface: #0b111b;
+  --spotlight-card-border: #455161;
+}
+.portfolio-card .portfolio-art { background: transparent; }
+.hero-atmosphere .aurora-container { mask-image:linear-gradient(to bottom,transparent,#000 16%,#000 78%,transparent); }
+.command-block textarea {
+  display:block;width:100%;resize:none;border:0;background:transparent;
+  color:#d5e2f3;font:12px/1.8 ui-monospace,SFMono-Regular,Menlo,monospace;
+  padding:0;overflow-wrap:anywhere;
+}
+.command-block textarea:focus-visible { outline:2px solid var(--accent);outline-offset:5px; }
+.magnet-example:focus-within [data-magnet-active] { transform:none!important; }
+@media(max-width:760px){.command-block textarea{font-size:11px;}}
+@media(max-width:760px){
+  .hero{min-height:760px;}
+  .hero-content{padding-bottom:150px;}
+  .art-orbit{right:-48%;top:-16%;}
+  .art-details{text-shadow:0 2px 14px #080b11;}
+}
+@media(prefers-reduced-motion:reduce){
+  .portfolio-card .spotlight-card__light,
+  .portfolio-card .spotlight-card__edge,
+  .portfolio-card .spotlight-card__grain { display:none!important; }
+}
