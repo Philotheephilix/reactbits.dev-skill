@@ -22,7 +22,7 @@ test('cinematic showcase stays usable across scenes and preferences',async({page
    await page.getByRole('button',{name:'Music release',exact:true}).click();
   await page.getByRole('button',{name:'Copy command'}).first().click();
   await expect(page.getByText('Copied',{exact:true})).toBeVisible();
-  expect(await page.evaluate(()=>navigator.clipboard.readText())).toContain('claude plugin install react-bits@reactbits.dev-skill');
+   expect(await page.evaluate(()=>navigator.clipboard.readText())).toContain('npx skills add https://github.com/philotheephilix/reactbits.dev-skill --skill react-bits');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   expect(errors).toEqual([]);
   await page.evaluate(()=>{(document.activeElement as HTMLElement)?.blur();window.scrollTo({top:0,behavior:'instant'});});

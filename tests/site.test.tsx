@@ -7,10 +7,10 @@ describe('installation command', () => {
   it('copies the exact command and reports success', async () => {
     const writeText = vi.fn().mockResolvedValue(undefined);
     Object.defineProperty(navigator, 'clipboard', {configurable:true,value:{writeText}});
-    render(<CopyCommand command="claude plugin install react-bits@reactbits.dev-skill" />);
+    render(<CopyCommand command="npx skills add https://github.com/philotheephilix/reactbits.dev-skill --skill react-bits" />);
     fireEvent.click(screen.getByRole('button', {name:'Copy command'}));
     expect(await screen.findByText('Copied')).toBeTruthy();
-    expect(writeText).toHaveBeenCalledWith('claude plugin install react-bits@reactbits.dev-skill');
+    expect(writeText).toHaveBeenCalledWith('npx skills add https://github.com/philotheephilix/reactbits.dev-skill --skill react-bits');
   });
   it('keeps the command available when clipboard fails', async () => {
     Object.defineProperty(navigator, 'clipboard', {configurable:true,value:{writeText:vi.fn().mockRejectedValue(new Error('denied'))}});

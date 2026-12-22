@@ -6,27 +6,19 @@ It teaches **how to choose and compose**, not another installation system: under
 
 ## Install the skill
 
-### Claude Code
+### Install with skills.sh
+
+Listed on [skills.sh — react-bits](https://skills.sh/philotheephilix/reactbits.dev-skill/react-bits). Install with the Skills CLI:
 
 ```bash
-claude plugin marketplace add Philotheephilix/reactbits.dev-skill
-claude plugin install react-bits@reactbits.dev-skill
+npx skills add https://github.com/philotheephilix/reactbits.dev-skill --skill react-bits
 ```
 
-Update: `claude plugin update react-bits@reactbits.dev-skill`.
+Follow the CLI prompts to select your supported coding agent and installation scope. This installs the **skill instructions and references**, not React Bits components or an MCP server. See the [Skills CLI documentation](https://skills.sh/docs/cli) for supported options.
 
-### OpenCode / portable agents
+### Manual installation
 
 Clone this repository, then copy the complete `react-bits/` directory into your project's `.opencode/skills/react-bits/` (OpenCode) or `.agents/skills/react-bits/` (compatible agents). Keep its reference files beside `SKILL.md`. Do not overwrite an existing skill without reviewing it.
-
-OpenCode also supports a local skill source in `opencode.json`:
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "skills": ["/absolute/path/to/reactbits.dev-skill"]
-}
-```
 
 The skill's description advertises ordinary UI needs. Automatic selection remains the agent's decision, not a guaranteed hook; explicitly ask to use `react-bits` if needed. The skill does not install an MCP server or grant tools/permissions.
 

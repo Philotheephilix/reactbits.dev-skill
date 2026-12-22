@@ -11,12 +11,14 @@
 - [Source repository](https://github.com/Philotheephilix/reactbits.dev-skill): portable files, licenses and development instructions.
 
 ## Installation
-Claude Code:
+Install with the Skills CLI; choose your supported coding agent and scope in its prompts:
 ```
-claude plugin marketplace add Philotheephilix/reactbits.dev-skill
-claude plugin install react-bits@reactbits.dev-skill
+npx skills add https://github.com/philotheephilix/reactbits.dev-skill --skill react-bits
 ```
 OpenCode: copy the complete `react-bits/` directory into `.opencode/skills/react-bits/` in the project. Compatible agents may use `.agents/skills/react-bits/`. Keep references beside SKILL.md; do not overwrite existing user files.
+
+- [skills.sh listing](https://skills.sh/philotheephilix/reactbits.dev-skill/react-bits): skill discovery and install command.
+- [Skills CLI documentation](https://skills.sh/docs/cli): installation and agent selection.
 
 ## Capabilities and limits
 The skill is guidance, not an MCP server or a component installer. Configure official shadcn MCP separately. Current MCP may provide add commands that must be executed separately; use the official shadcn CLI when MCP is unavailable. Do not infer tool access, installed components or authorization from this page. Agent skill-loading behavior varies; explicitly ask for `react-bits` when needed.

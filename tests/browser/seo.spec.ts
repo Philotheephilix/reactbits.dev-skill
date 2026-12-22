@@ -30,7 +30,7 @@ test('JavaScript-disabled visitors can read and install the skill',async({browse
   await page.goto('http://127.0.0.1:4173/reactbits.dev-skill/');
   await expect(page.getByRole('heading',{level:1})).toHaveText('React Bits skill');
   await page.getByRole('link',{name:'Install React Bits skill',exact:true}).click();
-  await expect(page.getByText('claude plugin install react-bits@reactbits.dev-skill',{exact:false}).first()).toBeVisible();
+  await expect(page.getByText('npx skills add https://github.com/philotheephilix/reactbits.dev-skill --skill react-bits',{exact:false}).first()).toBeVisible();
   await context.close();
 });
 
@@ -38,7 +38,8 @@ test('initial HTML exposes product, installation and credible links without Java
   const response=await page.request.get('./');
   const html=await response.text();
   expect(html).toContain('id="landing-title"');
-  expect(html).toContain('claude plugin install react-bits@reactbits.dev-skill');
+  expect(html).toContain('npx skills add https://github.com/philotheephilix/reactbits.dev-skill --skill react-bits');
+  expect(html).toContain('https://skills.sh/philotheephilix/reactbits.dev-skill/react-bits');
   expect(html).toContain('https://philotheephilix.in');
   expect(html).toContain('https://modelcontextprotocol.io');
   expect(html).toContain('application/ld+json');
