@@ -2,34 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#14281d" />
-  <title>React Bits skill — component selection for coding agents</title>
-  <meta name="description" content="Help coding agents choose and integrate React Bits components with purpose. Install through skills.sh for supported coding agents, with official shadcn MCP or CLI guidance." />
-  <meta name="robots" content="index,follow,max-image-preview:large" />
-  <meta name="author" content="Philotheephilix" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="React Bits skill" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:url" content="https://philotheephilix.github.io/reactbits.dev-skill/" />
-  <meta property="og:title" content="React Bits skill — component selection for coding agents" />
-  <meta property="og:description" content="Choose with judgment. Discover current React Bits source through official shadcn MCP or CLI. A portable skill for coding agents." />
-  <meta property="og:image" content="https://philotheephilix.github.io/reactbits.dev-skill/social-card.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="React Bits skill — choose with judgment, discover through official MCP" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="React Bits skill — component selection for coding agents" />
-  <meta name="twitter:description" content="A portable skill for choosing and integrating React Bits components through official shadcn MCP or CLI." />
-  <meta name="twitter:image" content="https://philotheephilix.github.io/reactbits.dev-skill/social-card.png" />
-  <meta name="twitter:image:alt" content="React Bits skill — choose with judgment, discover through official MCP" />
+  <title>React Bits skill — archive</title>
+  <meta name="description" content="This independent React Bits skill is no longer maintained. Use the official React Bits skill instead." />
   <link rel="canonical" href="https://philotheephilix.github.io/reactbits.dev-skill/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="author" href="https://philotheephilix.in/" />
-  <link rel="alternate" type="text/plain" title="Agent-readable guide" href="/reactbits.dev-skill/llms.txt" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://philotheephilix.github.io/reactbits.dev-skill/#website","url":"https://philotheephilix.github.io/reactbits.dev-skill/","name":"React Bits skill","inLanguage":"en"},{"@type":"WebPage","@id":"https://philotheephilix.github.io/reactbits.dev-skill/#webpage","url":"https://philotheephilix.github.io/reactbits.dev-skill/","name":"React Bits skill — component selection for coding agents","description":"A portable coding-agent skill for choosing and integrating React Bits components through official shadcn MCP or CLI.","isPartOf":{"@id":"https://philotheephilix.github.io/reactbits.dev-skill/#website"},"about":{"@id":"https://philotheephilix.github.io/reactbits.dev-skill/#software"},"author":{"@id":"https://philotheephilix.in/#person"},"inLanguage":"en"},{"@type":"SoftwareSourceCode","@id":"https://philotheephilix.github.io/reactbits.dev-skill/#software","name":"React Bits skill","description":"Portable instructions and references for coding agents to discover, compare, integrate and verify React Bits components.","codeRepository":"https://github.com/Philotheephilix/reactbits.dev-skill","url":"https://philotheephilix.github.io/reactbits.dev-skill/","license":"https://github.com/Philotheephilix/reactbits.dev-skill/blob/main/LICENSE","author":{"@id":"https://philotheephilix.in/#person"}},{"@type":"Person","@id":"https://philotheephilix.in/#person","name":"Philotheephilix","url":"https://philotheephilix.in/","sameAs":["https://github.com/Philotheephilix"]}]}</script>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080b11'/%3E%3Cpath d='M16 18h17c13 0 16 15 4 20l12 10H34L22 36v12h-6zm6 7v7h10c6 0 6-7 0-7z' fill='%23b9cbfb'/%3E%3C/svg%3E" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #14281d; color: #ebe9dc; font-family: system-ui, sans-serif; line-height: 1.7; }
+    main { width: 100%; max-width: 720px; padding: clamp(24px, 6vw, 56px); border: 1px solid #6d9375; border-radius: 12px; background: #1b3224; }
+    .label { color: #b0e6bc; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 12px 0 24px; font-size: clamp(32px, 7vw, 56px); line-height: 1.15; letter-spacing: -.04em; }
+    p { margin: 0 0 24px; }
+    a { color: #b0e6bc; text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #ebe9dc; outline-offset: 5px; }
+    .button { display: inline-block; padding: 12px 20px; border-radius: 6px; background: #b0e6bc; color: #14281d; font-weight: 700; text-decoration: none; }
+    .button:hover { background: #d1eed8; }
+    pre { padding: 16px; background: #14281d; border: 1px solid #6d9375; border-radius: 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    code { font-size: 14px; }
+    footer { margin-top: 32px; color: #b2c9b8; font-size: 14px; }
+  </style>
 </head>
-<body><noscript><p style="padding:16px;background:#14281d;color:#d8efdc;margin:0">Product information, installation instructions and links work without JavaScript. Interactive interface previews require JavaScript.</p></noscript><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+<body>
+  <main>
+    <div class="label">No longer maintained</div>
+    <h1>React Bits skill</h1>
+    <p><strong>This repository is no longer maintained now that the official React Bits skill has been released. Please use the official skill instead.</strong></p>
+    <p><a class="button" href="https://reactbits.dev/get-started/skill">Use the official React Bits skill ↗</a></p>
+    <p>Install the official skill in your project:</p>
+    <pre><code>npx skills add DavidHDev/react-bits --skill react-bits</code></pre>
+    <footer>This was an independent skill, not affiliated with React Bits. The original source remains in the <a href="https://github.com/Philotheephilix/reactbits.dev-skill">repository archive</a>.</footer>
+  </main>
+</body>
 </html>
