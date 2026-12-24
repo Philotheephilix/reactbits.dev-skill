@@ -1,3 +1,5 @@
+**This repository is no longer maintained now that the official React Bits skill has been released. Please use the [official skill](https://reactbits.dev/get-started/skill) instead.**
+
 # React Bits skill
 
 The **React Bits skill** (`react-bits`) for coding agents. Helps agents choose and integrate [React Bits](https://reactbits.dev) loaders, cards, backgrounds, text treatments and micro-interactions—even when you never mention React Bits. Includes aesthetic judgment and official shadcn MCP/CLI guidance.

@@ -25,6 +25,9 @@ body:has(.landing) { background:#14281d; }
 .landing-install { border:1px solid #b0e6bc66;padding:0 16px;border-radius:5px;background:#14281dcc; }
 .landing-header a:hover { color:#b0e6bc; }
 .landing-hero { min-height:max(820px,100dvh);position:relative;padding:170px 24px 150px;display:flex;align-items:center;flex-direction:column;text-align:center; }
+.maintenance-notice { max-width:900px;margin:0 0 32px;padding:18px 24px;border:1px solid var(--accent);border-radius:6px;background:#14281d;color:#ebe9dc;font-size:15px;line-height:1.7; }
+.maintenance-notice a { color:#b0e6bc;text-decoration:underline; }
+.maintenance-notice a:focus-visible { outline:2px solid #b0e6bc;outline-offset:4px; }
 .hero-word { width:100%;max-width:1200px; }
 .hero-word h1 { font-size:clamp(48px,10vw,150px);white-space:nowrap;max-width:none;line-height:1.16;font-weight:600; }
 html[data-pitch-wordmark] .landing:has(.living-field) .hero-word h1 { color:transparent; }
